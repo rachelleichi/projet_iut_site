@@ -1,0 +1,10 @@
+DOSSIER _FINAL/
+Plan_iut/
+
+# Ignorer tous les fichiers PDF et PowerPoint
+
+*.pptx
+
+# Ignorer les fichiers système
+.DS_Store
+Thumbs.db
