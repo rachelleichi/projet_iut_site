@@ -462,13 +462,96 @@
   }
   .reveal.visible { opacity: 1; transform: translateY(0); }
 
-  /* ── RESPONSIVE ── */
-  @media(max-width: 768px) {
-    .identity-grid, .engage-grid { grid-template-columns: 1fr; }
-    .hero-cards { grid-template-columns: repeat(2, 1fr); }
-    .nav-links { display: none; }
-    .services-header { flex-direction: column; align-items: flex-start; }
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  /* Navigation */
+  nav {
+    padding: 0.5rem 0;
   }
-  @media(max-width: 500px) {
-    .hero-cards { grid-template-columns: 1fr; }
+
+  .nav-inner {
+    padding: 0 1rem;
+    gap: 10px;
   }
+
+  .nav-links {
+    display: none; /* Cache les liens textes sur mobile */
+  }
+
+  .logo {
+    font-size: 1rem;
+  }
+
+  .nav-cta {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.75rem;
+    white-space: nowrap; /* Empêche le bouton de revenir à la ligne */
+  }
+
+  /* Hero Section */
+  #hero {
+    padding: 6rem 0 3rem; /* Réduit l'espace pour ne pas pousser le texte trop bas */
+    text-align: center;
+    min-height: auto; /* Permet à la section de s'adapter au contenu */
+  }
+
+  .hero-badge {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.8rem;
+  }
+
+  .hero-title {
+    font-size: 2.2rem; /* Taille fixe pour éviter les débordements */
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-sub {
+    font-size: 1rem;
+    margin: 0 auto 2rem;
+    padding: 0 1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column; /* Empile les boutons verticalement */
+    gap: 0.8rem;
+    align-items: stretch;
+  }
+
+  .btn-primary, .btn-ghost {
+    justify-content: center;
+    width: 100%;
+    padding: 0.8rem;
+  }
+
+  /* Hero Cards */
+  .hero-cards {
+    grid-template-columns: 1fr; /* Une seule colonne sur mobile */
+    margin-top: 3rem;
+  }
+
+  .hero-card {
+    padding: 1rem;
+  }
+
+  /* Autres sections */
+  .identity-grid, .engage-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .services-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.8rem; /* Encore plus petit pour les très petits téléphones */
+  }
+  
+  .card-num {
+    font-size: 1.8rem;
+  }
+}
